@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="google" content="notranslate">
+  <title>DiscussLearn — Learn Discussion Text Easily and Interactively</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%238B2252'/%3E%3Cpath d='M12 18a6 6 0 0 1 6-6h18a6 6 0 0 1 6 6v9a6 6 0 0 1-6 6H24l-8 6v-6a6 6 0 0 1-4-5.6V18Z' fill='%23fff'/%3E%3Cpath d='M45 25h2a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5h-1v5l-7-5h-9a5 5 0 0 1-5-5v-2' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta name="claude:search" content="DiscussLearn is an interactive English learning site about discussion text with the theme of carbon footprints. Students read the structure, language features, contrastive connectives, passive voice and fact versus opinion, study an annotated example about eating less meat, flip vocabulary flashcards and play a scored quiz. Bilingual English and Indonesian, mulberry plum and white design.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/router.js"></script>
+  <script defer src="js/examples.js"></script>
+  <script defer src="js/flashcards.js"></script>
+  <script defer src="js/quiz.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body translate="no" class="notranslate">
+  <nav>
+    <div class="wrap">
+      <a class="brand" href="#home">
+        <span class="mark">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 6a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3H8.5L5 15.5V13a3 3 0 0 1-2-2.8V6Z" fill="currentColor" />
+            <path d="M18.5 9.5H19a2.5 2.5 0 0 1 2.5 2.5v3.5a2.5 2.5 0 0 1-2.5 2.5h-.5v2.3L15.3 18H11a2.5 2.5 0 0 1-2.5-2.5v-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        DiscussLearn
+      </a>
+      <div class="links" id="links">
+        <a href="#home" data-p="home">Home</a>
+        <a href="#material" data-p="material">Material</a>
+        <a href="#example" data-p="example">Example</a>
+        <a href="#vocabulary" data-p="vocabulary">Vocabulary</a>
+        <a href="#quiz" data-p="quiz">Quiz</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HOME -->
+    <section class="page" id="home">
+      <div class="wrap">
+        <div class="hero">
+          <div>
+            <span class="tag">English Subject · Carbon Footprints</span>
+            <h1>Learn <b>Discussion Text</b> Easily and Interactively</h1>
+            <p class="sub">Read. Understand. Play. Weigh both sides of an issue.</p>
+            <p class="mu">DiscussLearn uses the theme of carbon footprints to explain the structure, language features, connectives and passive voice of Discussion Text, then lets you practice with a real example, flashcards and a point-based quiz.</p>
+            <div class="row">
+              <a class="btn" href="#material">Start Learning →</a>
+              <a class="btn ghost" href="#flow">See How It Works</a>
+            </div>
+          </div>
+
+          <svg viewBox="0 0 420 340" role="img" aria-label="A balance scale holding two speech bubbles representing pro and contra arguments in a discussion text">
+            <rect x="135" y="24" width="150" height="32" rx="16" fill="var(--pl)" stroke="var(--pr)" stroke-width="2.5" />
+            <rect x="165" y="36" width="90" height="8" rx="4" fill="var(--pr)" />
+            <line x1="210" y1="56" x2="210" y2="282" stroke="var(--bd)" stroke-width="5" stroke-linecap="round" />
+            <line x1="95" y1="88" x2="325" y2="88" stroke="var(--pr)" stroke-width="5" stroke-linecap="round" />
+            <circle cx="210" cy="88" r="9" fill="var(--pr)" />
+            <line x1="107" y1="88" x2="107" y2="112" stroke="var(--bd)" stroke-width="3" />
+            <line x1="313" y1="88" x2="313" y2="134" stroke="var(--bd)" stroke-width="3" />
+
+            <!-- Pro bubble -->
+            <rect x="24" y="112" width="166" height="122" rx="18" fill="var(--card)" stroke="var(--ok)" stroke-width="3.5" />
+            <path d="M52 234 L52 256 L78 234 Z" fill="var(--ok)" />
+            <rect x="42" y="132" width="34" height="34" rx="10" fill="var(--okl)" />
+            <path d="M51 149l6 6 11-13" stroke="var(--ok)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <rect x="88" y="138" width="82" height="10" rx="5" fill="var(--ok)" />
+            <rect x="88" y="156" width="60" height="8" rx="4" fill="var(--bd)" />
+            <rect x="42" y="182" width="128" height="9" rx="4.5" fill="var(--bd)" />
+            <rect x="42" y="202" width="102" height="9" rx="4.5" fill="var(--bd)" />
+
+            <!-- Contra bubble -->
+            <rect x="230" y="134" width="166" height="122" rx="18" fill="var(--card)" stroke="var(--pr)" stroke-width="3.5" />
+            <path d="M368 256 L368 278 L342 256 Z" fill="var(--pr)" />
+            <rect x="248" y="154" width="34" height="34" rx="10" fill="var(--pl)" />
+            <path d="M258 171h14" stroke="var(--pr)" stroke-width="4.5" stroke-linecap="round" />
+            <rect x="294" y="160" width="82" height="10" rx="5" fill="var(--pr)" />
+            <rect x="294" y="178" width="58" height="8" rx="4" fill="var(--bd)" />
+            <rect x="248" y="204" width="128" height="9" rx="4.5" fill="var(--bd)" />
+            <rect x="248" y="224" width="104" height="9" rx="4.5" fill="var(--bd)" />
+
+            <!-- Conclusion base -->
+            <path d="M168 308 L210 278 L252 308 Z" fill="var(--pl)" stroke="var(--pr)" stroke-width="3" stroke-linejoin="round" />
+            <rect x="145" y="308" width="130" height="12" rx="6" fill="var(--pr)" />
+          </svg>
+        </div>
+
+        <div id="flow" class="head">
+          <span class="tag">Learning Flow</span>
+          <h2>What You Will Do Here</h2>
+          <p class="mu">Four simple steps, from theory to a fun quiz.</p>
+        </div>
+
+        <div class="grid">
+          <a class="card step" href="#material">
+            <div class="ic">⚖️</div>
+            <h3>1. Material</h3>
+            <p class="mu">Learn the structure, language and grammar.</p>
+          </a>
+          <a class="card step" href="#example">
+            <div class="ic">💬</div>
+            <h3>2. Example</h3>
+            <p class="mu">Read two-sided texts with every part labeled.</p>
+          </a>
+          <a class="card step" href="#vocabulary">
+            <div class="ic">🔊</div>
+            <h3>3. Vocabulary</h3>
+            <p class="mu">Flip flashcards of carbon and debate words.</p>
+          </a>
+          <a class="card step" href="#quiz">
+            <div class="ic">🎯</div>
+            <h3>4. Quiz</h3>
+            <p class="mu">Earn points, build a streak, get a score report.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATERIAL -->
+    <section class="page" id="material">
+      <div class="wrap">
+        <div class="head">
+          <span class="tag">Module 1</span>
+          <h1>Discussion Text: Carbon Footprints</h1>
+          <p class="mu">A carbon footprint is the amount of greenhouse gas produced by the activities of a person or group. Choices about travel, food and energy have pros and cons, so they suit a discussion text.</p>
+        </div>
+
+        <div class="stack">
+          <div class="card">
+            <h3>Definition and Purpose</h3>
+            <div class="bi">
+              <div class="blk">
+                <span>English</span>
+                <p>A discussion text presents an issue from two or more points of view, for and against, in a balanced way. The reader can then judge the issue for himself or herself.</p>
+              </div>
+              <div class="blk id">
+                <span>Bahasa Indonesia</span>
+                <p>Discussion text menyajikan sebuah isu dari dua sudut pandang atau lebih, yang setuju dan yang tidak, secara seimbang. Pembaca lalu menilai sendiri. Penulis tidak memihak di awal.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Generic Structure</h3>
+            <p class="mu">Empat bagian utama:</p>
+            <div class="flow">
+              <div><b>Issue</b>Introduces the issue and its background.</div>
+              <div><b>Arguments for</b>Reasons that support the issue.</div>
+              <div><b>Arguments against</b>Reasons that oppose the issue.</div>
+              <div><b>Conclusion</b>Weighs both sides and gives a summary or advice.</div>
+            </div>
+            <div class="ex">
+              <small>Clue words</small><br>
+              Pro: supporters, those who agree. Contra: opponents, critics, those who disagree.
+            </div>
+            <div class="ex">
+              <small>Common mistake</small><br>
+              The side written first is not the writer’s opinion. Check the conclusion instead.
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Language Features</h3>
+            <p class="mu">Ciri kebahasaan teks discussion:</p>
+            <div class="list">
+              <div><strong>Generic participants</strong><small>Cars, factories, scientists, the government.</small></div>
+              <div><strong>Simple present tense</strong><small>“Factories produce a lot of CO2.”</small></div>
+              <div><strong>Thinking and saying verbs</strong><small>Think, believe, argue, claim, suggest.</small></div>
+              <div><strong>Modality</strong><small>Must (kuat), should (saran), may, might, could (kemungkinan).</small></div>
+              <div><strong>Connectives</strong><small>Moreover, in addition, however, on the other hand.</small></div>
+              <div><strong>Base verb after modal</strong><small>“can reduce”, not “can reduces”.</small></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Contrastive Connectives</h3>
+            <p class="mu">Dipakai untuk menghubungkan dua pandangan yang berlawanan:</p>
+            <div class="list">
+              <div><strong>However</strong><small>Awal kalimat + koma. “Buses are cheap. However, many people drive.”</small></div>
+              <div><strong>On the other hand</strong><small>Awal kalimat. “Trains are clean. On the other hand, they are costly.”</small></div>
+              <div><strong>Whereas / while</strong><small>Menghubungkan dua klausa yang kontras.</small></div>
+              <div><strong>Although / even though</strong><small>Klausa pengalah: “Although solar power is clean, panels are expensive.”</small></div>
+              <div><strong>But / nevertheless</strong><small>“Cycling is slow. Nevertheless, it has no emissions.”</small></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Passive Voice</h3>
+            <p class="mu">Dipakai saat pelaku tidak penting atau tidak disebut. Rumus: be + V3, pelaku (jika perlu) setelah “by”.</p>
+            <div class="list">
+              <div><strong>Simple present</strong><small>is/am/are + V3: “Gas is released by cars.”</small></div>
+              <div><strong>Simple past</strong><small>was/were + V3: “The trees were cut down.”</small></div>
+              <div><strong>Modal</strong><small>modal + be + V3: “Waste can be recycled.”</small></div>
+              <div><strong>Present perfect</strong><small>has/have been + V3: “Many trees have been planted.”</small></div>
+            </div>
+            <div class="ex">
+              <small>Active to passive</small><br>
+              “Farms produce methane.” → “Methane is produced by farms.”
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Fact vs Opinion</h3>
+            <div class="bi">
+              <div class="blk">
+                <span>Fact</span>
+                <p>Can be checked with data or science.</p>
+                <div class="ex">“Trees absorb carbon dioxide.”</div>
+              </div>
+              <div class="blk id">
+                <span>Opinion</span>
+                <p>Shows a belief or feeling, often softened by “some people argue”.</p>
+                <div class="ex">“Everyone should stop driving.”</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="center">
+            <a class="btn" href="#example">Continue to Example →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXAMPLE -->
+    <section class="page" id="example">
+      <div class="wrap">
+        <div class="head">
+          <span class="tag">Module 2</span>
+          <h1>Examples of Discussion Text</h1>
+          <p class="mu">Each part is labeled with its generic structure. Words with a dotted underline are new vocabulary — hover or tap to see the meaning.</p>
+        </div>
+
+        <div class="example-list" id="example-list"></div>
+
+        <div class="center mt-2">
+          <a class="btn" href="#vocabulary">Continue to Vocabulary →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VOCABULARY -->
+    <section class="page" id="vocabulary">
+      <div class="wrap">
+        <div class="head">
+          <span class="tag">Module 3</span>
+          <h1>Vocabulary for Discussion Text</h1>
+          <p class="mu">Useful words for talking about carbon footprints and two-sided issues. Tap a card to flip it, or press the speaker button to hear the pronunciation.</p>
+        </div>
+
+        <div class="vocab-toolbar">
+          <div class="pg">
+            <span>Cards flipped</span>
+            <div class="bar"><i id="pf"></i></div>
+            <b id="pt">0/16</b>
+          </div>
+          <button type="button" class="sound-toggle on" id="vocab-sound" aria-pressed="true">🔊 Sound: On</button>
+        </div>
+
+        <div class="grid" id="cards"></div>
+
+        <div class="center mt-2">
+          <a class="btn" href="#quiz">Continue to Quiz →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="page" id="quiz">
+      <div class="wrap narrow">
+        <div class="head">
+          <span class="tag">Module 4</span>
+          <h1>Quiz</h1>
+          <p class="mu">Answer 20 questions. Each correct answer earns 10 points, and a streak earns bonus points.</p>
+        </div>
+
+        <div class="card" id="qbox"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-brand">
+        <strong>DiscussLearn</strong>
+        <span>Digital Learning Media — English</span>
+      </div>
+      <div class="foot-meta">
+        <span>Topic: Discussion Text · Carbon Footprints</span>
+        <span>Created by <strong>Venia Veronica</strong></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
